@@ -6,13 +6,13 @@ admin-bundle:
             target_php: '8.5'
             frontend: true
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         4.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             frontend: true
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 block-bundle:
     branches:
@@ -20,12 +20,12 @@ block-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         5.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 classification-bundle:
     branches:
@@ -34,13 +34,13 @@ classification-bundle:
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         4.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 doctrine-extensions:
     has_documentation: false
@@ -62,13 +62,13 @@ doctrine-mongodb-admin-bundle:
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         4.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 doctrine-orm-admin-bundle:
     documentation_badge_slug: sonata-project-doctrineormadminbundle
@@ -78,12 +78,12 @@ doctrine-orm-admin-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         4.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 entity-audit-bundle:
     excluded_files:
@@ -96,12 +96,12 @@ entity-audit-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         1.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 exporter:
     documentation_badge_slug: sonata-project-exporter
@@ -112,13 +112,13 @@ exporter:
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         3.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 formatter-bundle:
     branches:
@@ -126,12 +126,12 @@ formatter-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         5.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 form-extensions:
     has_test_kernel: false
@@ -142,14 +142,14 @@ form-extensions:
             frontend: true
             frontend_tests: true
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         2.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             frontend: true
             frontend_tests: true
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 intl-bundle:
     has_test_kernel: false
@@ -158,12 +158,12 @@ intl-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         3.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 media-bundle:
     documentation_badge_slug: sonata-project-sonatamediabundle
@@ -173,13 +173,13 @@ media-bundle:
             target_php: '8.5'
             php_extensions: ['mongodb', 'gd']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         4.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             php_extensions: ['mongodb', 'gd']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 page-bundle:
     branches:
@@ -188,13 +188,13 @@ page-bundle:
             target_php: '8.5'
             frontend: true
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         4.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             frontend: true
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 seo-bundle:
     has_test_kernel: false
@@ -203,12 +203,12 @@ seo-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         3.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 translation-bundle:
     branches:
@@ -216,13 +216,13 @@ translation-bundle:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
                 knplabs/doctrine-behaviors: ['^3.0']
         3.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
                 knplabs/doctrine-behaviors: ['^3.0']
 
 twig-extensions:
@@ -232,12 +232,12 @@ twig-extensions:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         2.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
 
 user-bundle:
     branches:
@@ -246,10 +246,10 @@ user-bundle:
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
         5.x:
             php: ['8.2', '8.3', '8.4', '8.5', '8.6']
             target_php: '8.5'
             php_extensions: ['mongodb']
             variants:
-                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*']
+                symfony/symfony: ['6.4.*', '7.4.*', '8.1.*', '8.2.*']
